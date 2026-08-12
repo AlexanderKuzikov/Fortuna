@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /design-variants/
+
+Sitemap: https://fortuna-perm.com/sitemap.xml
